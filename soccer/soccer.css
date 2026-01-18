@@ -1,0 +1,615 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f6f8f6;
+}
+
+/* #06cc0f
+ #148d3e 
+ #f6f8f6
+ #13ec5b
+ #00db00
+ */
+p {
+    font-size: small;
+    line-height: 15px;
+    color: #000000ab;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    height: 10vh;
+    background-color: white;
+    align-items: center;
+    border-bottom: #afafaf solid 1px;
+}
+
+.ossi {
+    margin: 2%;
+    width: 15%;
+    height: 100%;
+    background-image: url(../image/ossi.png);
+    background-size: cover;
+    background-position: center;
+
+}
+
+.ossi a {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+nav {
+    width: 80%;
+}
+
+nav ul {
+    display: flex;
+    justify-content: end;
+    list-style: none;
+    gap: 5%;
+    margin-right: 5%;
+}
+
+nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 100%;
+    font-weight: bold;
+}
+
+.home:hover {
+    color: #06d711;
+}
+
+.anchor1 {
+    color: #148d3e;
+}
+
+.anchor2:hover {
+    color: #a56a2a;
+}
+
+.anchor3:hover {
+    color: #9acd32;
+}
+
+.anchor4:hover {
+    color: #03b4d8;
+}
+
+.sign {
+    background-color: #148d3e;
+    border: 2px solid #148d3e;
+    border-radius: 7px;
+    padding: 10% 5px;
+    transition: 0.3s;
+}
+
+.sign:hover {
+    background-color: transparent;
+    color: #148d3e;
+}
+
+.container {
+    padding: 0 5%;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 90vh;
+}
+
+.interface {
+    background-image:
+        linear-gradient(to bottom, #00000089, #0000009e), url(../image/stadium3.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    height: 80%;
+    width: 80%;
+    margin: 3% 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1%;
+}
+
+.interface h1 {
+    font-size: 65px;
+    font-weight: 800;
+    color: white;
+}
+
+.b {
+    color: #004d98;
+}
+
+.r {
+    color: #a50044;
+}
+
+.y {
+    color: #edbb00;
+}
+
+
+.interface p {
+    color: rgba(255, 255, 255, 0.822);
+    width: 40%;
+    text-align: center;
+}
+
+.interface button {
+    background-color: #edbb00;
+    margin-top: 3%;
+    border: none;
+    border-radius: 7px;
+    height: 10%;
+    width: 20%;
+    font-weight: 800;
+    transition: 0.3s;
+    border: 2px solid #edbb00;
+}
+
+.interface button a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    color: #000;
+    text-decoration: none;
+}
+
+.interface button:hover {
+    background-color: transparent;
+    color: #edbb00;
+}
+
+.interface button a:hover {
+    background-color: transparent;
+    color: #edbb00;
+}
+
+aside {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rest {
+    display: flex;
+    height: 45%;
+    width: 900px;
+}
+
+.rest1 {
+    height: 100%;
+    width: 70%;
+}
+
+.rest1 h2 {
+    width: 90%;
+    margin: 10px;
+}
+
+.hd1 {
+    font-size: 25px;
+    color: #148d3e;
+}
+
+.and {
+    color: #000;
+}
+
+.rest1 p {
+    width: 90%;
+    margin: 2%;
+}
+
+.ball {
+    background-image:
+        linear-gradient(to top, #00000000, #00000034),
+        url(../image/ball.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    height: 200px;
+    width: 30%;
+    align-self: center;
+}
+
+hr {
+    width: 80%;
+}
+
+.legends {
+    height: 10%;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.cards {
+    display: flex;
+    width: 100%;
+    height: 45%;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-self: start;
+    height: 95%;
+    width: 200px;
+    max-width: 200px;
+    gap: 10px;
+    margin: 10px 3% 0 3%;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.card p {
+    font-size: 10px;
+}
+
+.puc p {
+    font-size: 12px;
+    color: #74acdf;
+    font-weight: 800;
+}
+
+.puc2 p {
+    color: #fedd00;
+
+}
+
+.puc3 p {
+    color: #da291c;
+
+}
+
+.puc {
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px 10px 0 0;
+    height: 50%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    justify-content: end;
+    padding-left: 10px;
+    padding-bottom: 5px;
+    gap: 5px;
+}
+
+.puc1 {
+    background-image: url(../image/Messi.jpg);
+}
+
+.puc2 {
+    background-image: url(../image/Pele.jpg);
+}
+
+.puc3 {
+    background-image: url(../image/Cristiano.jpg);
+}
+
+.puc h2 {
+    font-size: 15px;
+    color: white;
+}
+
+.p {
+    height: 30%;
+    padding: 0 10px;
+    font-size: 20px;
+}
+
+
+.card hr {
+    width: 90%;
+    align-self: center;
+}
+
+.inf {
+    display: flex;
+    width: 90%;
+    justify-content: space-between;
+}
+
+footer {
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-top: #afafaf solid 1px;
+}
+
+footer a {
+    text-decoration: none;
+    color: rgb(91, 90, 90);
+    font-size: large;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: black;
+}
+
+@media(max-width:1040px) {
+
+    .interface h1 {
+        font-size: 45px;
+    }
+
+    .interface {
+        height: 70%;
+    }
+
+    .interface p {
+        width: 400px;
+    }
+
+    .interface button {
+        width: 100px;
+        height: 30px;
+    }
+
+    .interface button a {
+        font-size: 10px;
+    }
+
+    nav ul li a {
+        font-size: 90%;
+    }
+
+    .rest {
+        width: 700px;
+    }
+
+    .hd1 {
+        font-size: 20PX;
+    }
+
+    .hd2 {
+        font-size: 17px;
+    }
+
+    .rest1 p {
+        font-size: 10px;
+    }
+
+}
+
+
+@media(max-width:700px) {
+
+    .ossi {
+        width: 120px;
+    }
+
+    nav ul li a {
+        font-size: 80%;
+    }
+
+    .container {
+        padding: 0;
+    }
+
+    .interface button {
+        width: 80px;
+        height: 20px;
+    }
+
+    .interface button a {
+        font-size: 8px;
+    }
+
+    .interface h1 {
+        font-size: 35px;
+    }
+
+    .interface p {
+        font-size: 65%;
+        width: 300px;
+
+    }
+
+    aside {
+        height: 1000px;
+    }
+
+    .rest {
+        height: 300px;
+        width: 600px;
+    }
+
+    .cards {
+        height: 700px;
+    }
+
+    .card {
+        height: 250px;
+    }
+
+    .ball {
+        width: 200px;
+    }
+
+    .legends h2 {
+        font-size: 20px;
+    }
+
+    .legends p {
+        font-size: 10px;
+    }
+
+    .card .p {
+        font-size: 8px;
+        font-weight: 600;
+    }
+
+}
+
+@media(max-width:650px) {
+    .interface {
+        width: 90%;
+        height: 300px;
+    }
+
+    .container {
+        height: 1300px;
+    }
+
+    nav ul li a {
+        font-size: 10px;
+    }
+
+    .rest {
+        width: 500px;
+    }
+
+    .p {
+        height: 100px;
+    }
+
+    .inf p {
+        font-size: 8px;
+    }
+}
+
+@media(max-width:520px) {
+    header {
+        height: 40px;
+    }
+
+    nav ul li a {
+        font-size: 7px;
+    }
+
+    nav {
+        width: 300px;
+    }
+
+    .ossi {
+        width: 90px;
+    }
+    .container{
+        height: 1100px;
+    }
+
+    main {
+        height: 250px;
+    }
+
+    aside {
+        height: 850px;
+    }
+
+
+    .interface {
+        height: 100%;
+        width: 90%;
+    }
+
+    .interface h1 {
+        font-size: 26px;
+    }
+
+    .interface p {
+        font-size: 8px;
+        width: 200px;
+    }
+
+    .rest {
+        height: 220px;
+        width: 350px;
+        gap: 5px;
+    }
+
+
+    .rest1 p {
+        font-size: 7px;
+    }
+
+    .hd1 {
+        font-size: 14px;
+    }
+
+    .hd2 {
+        font-size: 9px;
+    }
+
+    .ball {
+        width: 150px;
+        height: 100px;
+    }
+
+    .legends h2 {
+        font-size: 18px;
+    }
+
+    .legends p {
+        font-size: 9px;
+        width: 290px;
+    }
+
+    .card {
+        height: 250px;
+        width: 140px;
+    }
+
+    .card1 {
+        width: 180px;
+    }
+
+    .card1 .p {
+        font-size: 10px;
+    }
+
+    .puc3 {
+        height: 105px;
+    }
+
+    footer {
+        height: 30px;
+    }
+
+    footer a {
+        font-size: 15px;
+    }
+
+    .card3 h2 {
+        font-size: 10px;
+    }
+
+}

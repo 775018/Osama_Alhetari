@@ -1,0 +1,512 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f6f8f6;
+}
+
+/* #06cc0f
+ #148d3e 
+ #13ec5b
+ #00db00 */
+
+p {
+    font-size: small;
+    line-height: 20px;
+    color: #000000b2;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    height: 10vh;
+    background-color: white;
+    align-items: center;
+    border-bottom: #afafaf solid 1px;
+}
+
+.ossi {
+    margin: 2%;
+    width: 15%;
+    height: 100%;
+    background-image: url(../image/ossi.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.ossi a {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+nav {
+    width: 80%;
+}
+
+nav ul {
+    display: flex;
+    justify-content: end;
+    list-style: none;
+    gap: 5%;
+    margin-right: 5%;
+}
+
+nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 100%;
+    font-weight: bold;
+}
+
+.home {
+    color: #00db00;
+}
+
+.anchor1:hover {
+    color: #148d3e;
+}
+
+.anchor2:hover {
+    color: #aa5326;
+}
+
+.anchor3:hover {
+    color: #9acd32;
+}
+
+.anchor4:hover {
+    color: #03b4d8;
+}
+
+.sign {
+    background-color: #00db00;
+    border: 2px solid #00db00;
+    border-radius: 7px;
+    padding: 10% 5px;
+    transition: 0.3s;
+}
+
+.sign:hover {
+    background-color: transparent;
+    color: #00db00;
+}
+
+.container {
+    padding: 0 5%;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 90vh;
+}
+
+.interface {
+    background-image:
+        linear-gradient(to bottom, #00000093, #00000070), url(../image/stadium.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    height: 80%;
+    width: 80%;
+    margin: 3% 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1%;
+}
+
+.interface h1 {
+    font-size: 65px;
+    font-weight: 800;
+    color: white;
+}
+
+span {
+    color: #00db00;
+}
+
+.interface p {
+    color: rgba(255, 255, 255, 0.822);
+    text-align: center;
+    width: 60%;
+}
+
+.interface button {
+    background-color: #00db00;
+    margin-top: 3%;
+    border: none;
+    border-radius: 7px;
+    height: 10%;
+    width: 20%;
+    font-weight: 800;
+    transition: 0.3s;
+    border: 2px solid #00db00;
+}
+
+.interface button a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    color: #000;
+    text-decoration: none;
+}
+
+.interface button:hover {
+    background-color: transparent;
+    color: #00db00;
+}
+
+.interface button a:hover {
+    background-color: transparent;
+    color: #00db00;
+}
+
+aside {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.rest {
+    display: flex;
+    justify-content: space-around;
+    height: 30%;
+    width: 70%;
+    align-items: center;
+}
+
+.rest h2 {
+    width: 50%;
+}
+
+.rest p {
+    width: 50%;
+}
+
+hr {
+    width: 80%;
+}
+
+
+.cards {
+    display: flex;
+    width: 100%;
+    height: 70%;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+    width: 170px;
+    gap: 15px;
+    padding: 8px 5px 5px 12px;
+    margin: 0 20px;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.cards h3 {
+    font-size: 20px;
+}
+
+.card1 h3 {
+    color: #148d3e;
+}
+
+.card2 h3 {
+    color: #aa5326;
+}
+
+.card3 h3 {
+    color: #9acd32;
+}
+
+.card4 h3 {
+    color: #03b4d8;
+}
+
+.puc {
+    border-radius: 10px;
+    height: 150px;
+    width: 147px;
+    background-size: cover;
+    background-position: center;
+}
+
+.puc1 {
+    background-image: url(../image/soccer.jpg);
+}
+
+.puc2 {
+    background-image: url(../image/basketball.jpg);
+}
+
+.puc3 {
+    background-image: url(../image/tennis.jpg);
+}
+
+.puc4 {
+    background-image: url(../image/swimmingpool.jpg);
+}
+
+.puc a {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+
+
+.card-link {
+    width: 90%;
+    text-decoration: none;
+    font-weight: 600;
+    color: #000;
+}
+
+.card-link::after {
+    content: "→";
+}
+
+.k1:hover {
+    color: #148d3e;
+}
+
+.k2:hover {
+    color: #a56a2a;
+}
+
+.k3:hover {
+    color: #9acd32;
+}
+
+.k4:hover {
+    color: #03b4d8;
+}
+
+
+footer {
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-top: #afafaf solid 1px;
+}
+
+footer a {
+    text-decoration: none;
+    color: rgb(91, 90, 90);
+    font-size: large;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: black;
+}
+
+@media(max-width:1000px) {
+    .interface h1 {
+        font-size: 45px;
+    }
+
+    .interface {
+        height: 70%;
+    }
+
+    .interface p {
+        font-size: 75%;
+    }
+
+    .interface button {
+        width: 100px;
+        height: 30px;
+    }
+
+    .interface button a {
+        font-size: 10px;
+    }
+
+    nav ul li a {
+        font-size: 90%;
+    }
+
+    .rest {
+        height: 10%;
+        width: 90%;
+    }
+
+    hr {
+        display: none;
+    }
+
+    .cards {
+        height: 90%;
+    }
+
+    .card {
+        height: 260px;
+    }
+
+    .cards h3,
+    a {
+        font-size: 15px;
+    }
+
+    .cards p {
+        font-size: 11px;
+    }
+}
+
+@media(max-width:700px) {
+
+    .ossi {
+        width: 120px;
+    }
+
+    nav ul li a {
+        font-size: 80%;
+    }
+
+    .interface button {
+        height: 20px;
+        width: 80px;
+    }
+
+    .interface button a {
+        font-size: 8px;
+    }
+
+    .interface h1 {
+        font-size: 40px;
+    }
+
+    .interface p {
+        font-size: 65%;
+    }
+
+    .rest h2 {
+        font-size: 17px;
+    }
+
+    .rest p {
+
+        font-size: 10px;
+    }
+}
+
+
+@media(max-width:650px) {
+    nav ul li a {
+        font-size: 10px;
+    }
+
+    .interface {
+        width: 100%;
+        height: 300px;
+    }
+
+    .container {
+        height: 1000px;
+    }
+}
+
+@media(max-width:520px) {
+    header {
+        height: 40px;
+    }
+
+    nav ul li a {
+        font-size: 7px;
+    } 
+
+    .ossi {
+        width: 90px;
+    }
+
+    .container {
+        height: 900px;
+    }
+
+    main {
+        height: 250px;
+    }
+
+    aside {
+        height: 700px;
+    }
+
+    .interface {
+        height: 100%;
+        width: 100%;
+    }
+
+    .interface h1 {
+        font-size: 30px;
+    }
+
+    .interface p {
+        font-size: 8px;
+        width: 300px;
+    }
+
+    .card {
+        width: 120px;
+    }
+
+    .cards h3,
+    a {
+        font-size: 10px;
+    }
+
+    .cards p {
+        font-size: 9px;
+    }
+
+    .puc {
+        width: 100px;
+        height: 90px;
+    }
+
+    .rest h2 {
+        font-size: 13px;
+    }
+
+    .rest p {
+
+        font-size: 7px;
+    }
+
+    footer {
+        height: 30px;
+    }
+
+    footer a {
+        font-size: 15px;
+    }
+
+}

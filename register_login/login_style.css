@@ -1,0 +1,135 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    color: #444;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #f1f2f6;
+}
+
+.logo {
+    height: 10vh;
+    width: 100%;
+}
+
+header {
+    display: flex;
+    height: 65px;
+    background-color: transparent;
+    padding: 0 0 0 5%;
+}
+
+.ossi {
+    width: 150px;
+    height: 65px;
+    background-image: url(../image/ossi.png);
+    background-position: center;
+    background-size: cover;
+}
+
+.ossi a {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+h2 {
+    font-size: 35px;
+    margin: 10px;
+    font-family: cursive
+}
+
+.con {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    width: 100%;
+}
+
+.con1 {
+    background-image: url(../image/user.png);
+    background-size: cover;
+    width: 80px;
+    height: 80px;
+    align-self: center;
+    margin-top: 30px;
+    border-radius: 40px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    background-color: #f1f0f6;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 300px;
+    height: 400px;
+    gap: 10px;
+    font-weight: 600;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3),
+        -10px -10px 20px white;
+}
+
+h1 {
+    color: #00db00;
+    font-weight: 800;
+    align-self: center;
+    font-size: 20px;
+    padding-top: 15px;
+}
+
+input {
+    display: block;
+    width: 75%;
+    height: 35px;
+    padding: 7px;
+    align-self: center;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    background-color: #f1f2f6;
+    box-shadow: inset 6px 6px 10px rgba(0, 0, 0, 0.15),
+        inset -6px -6px 10px rgba(255, 255, 255, 0.9);
+}
+
+label {
+    padding: 0 0 0 35px;
+}
+
+button {
+    width: 75%;
+    align-self: center;
+    background-color: #00db00;
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 7px;
+    border: none;
+    font-weight: 800;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #f1f2f6;
+    color: #00db00;
+    box-shadow: inset 6px 6px 10px rgba(0, 0, 0, 0.15),
+        inset -6px -6px 10px rgba(255, 255, 255, 0.9);
+
+}
+
+p {
+    align-self: center;
+}
+
+p a {
+    color: #00db00;
+    text-decoration: none;
+}

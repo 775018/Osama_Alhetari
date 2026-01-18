@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ossi Sport</title>
+    <link rel="stylesheet" href="tennis.css">
+</head>
+
+<body>
+    <header>
+        <div class="ossi">
+            <a href="../index/index.html"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index/index.html" class="home">Home</a></li>
+                <li><a href="../soccer/soccer.html" class="anchor1">Soccer</a></li>
+                <li><a href="../basketball/basketball.html" class="anchor2">Basketball</a></li>
+                <li><a href="tennis.html" class="anchor3">Tennis</a></li>
+                <li><a href="#" class="anchor4">Swimming</a></li>
+                <li><a href="../register_login/login.html" class="sign">Sign In</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <main>
+            <div class="interface">
+                <h1>The <span>Essence</span> of <span>Tennis</span></h1>
+                <p>A battle of precision, intensity, and mental strength-the true essence of tennis.</p>
+                <button type="submit"> <a href="#te">Explore Sports</a></button>
+            </div>
+        </main>
+        <aside id="te">
+            <div class="left">
+                <h2>History <span>&</span> Description</h2>
+                <p>Tennis is a racket sport that can be played individually against a single opponent or between two
+                    teams of two players each. Each player uses a tennis racket strung with cord to strike a hollow
+                    rubber ball covered with felt over or around a net and into the opponent’s court.</p>
+                <p>The game requires a combination of physical fitness, hand-eye coordination, speed, and strategic
+                    thinking. Players must anticipate their opponent’s moves, control the direction and power of the
+                    ball, and adapt quickly to different playing surfaces and conditions.</p>
+                <p>Originating in 12th-century France as jeu de paume (game of the palm), it initially involved
+                    hitting the ball with the hand. By the 16th century, rackets came into use, and the game began
+                    to be called tennis. The modern game originated in Birmingham, England, in the late 19th century
+                    as lawn tennis.</p>
+                <p>Over time, tennis evolved into an international sport with standardized rules and global
+                    competitions. Today, it is governed by the International Tennis Federation (ITF) and played
+                    professionally in major tournaments such as the Grand Slams: the Australian Open, French Open,
+                    Wimbledon, and the US Open.</p>
+            </div>
+            <div class="right">
+                <div class="cards">
+                    <h2>Legends of the Game</h2>
+                    <div class="card card1">
+                        <div class="puc puc1"></div>
+                        <div class="inf">
+                            <h3>Serena Williams</h3>
+                            <p>23 Grand Slam Singels Titles</p>
+                        </div>
+                    </div>
+                    <div class="card card2">
+                        <div class="puc puc2"></div>
+                        <div class="inf">
+                            <h3>Roger Federer</h3>
+                            <p>"The Swiss Maestro</p>
+                        </div>
+                    </div>
+                    <div class="card card3">
+                        <div class="puc puc3"></div>
+                        <div class="inf">
+                            <h3>Steffi Graf</h3>
+                            <p>Golden Slam Winner(1988)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery">
+                    <h3>Gallery</h3>
+                    <div class="wow">
+
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+    <footer>
+        <a href="#">Contact Us</a>
+    </footer>
+</body>
+
+</html>
